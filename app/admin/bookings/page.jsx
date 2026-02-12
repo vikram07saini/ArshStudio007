@@ -1,5 +1,5 @@
 import { db } from "@/config/db";
-import BookingActions from "@/components/BookingActions";
+import BookingActions from "@/Components/BookingActions";
 
 export const dynamic = "force-dynamic";
 
